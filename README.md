@@ -28,7 +28,6 @@ meter_ai is a machine learning project focused on object detection and synthetic
 ## Directory Structure
 - `masks/`: Contains training/test images with masks.
 - `models/`: Stores trained models (e.g., `EF303complete.pt`).
-- `scripts/`: Python scripts for training, prediction, and data generation.
 
 ## Contributing
 - Fork the repository.
